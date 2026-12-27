@@ -6,4 +6,5 @@ Python, Java, HTML and CSS, Git and GitHub.
 
 ## Non-technical
 
-To be added.
+Problem-solving, critical thinking and continuous learning.
+
